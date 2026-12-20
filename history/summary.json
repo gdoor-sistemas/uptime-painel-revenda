@@ -4,9 +4,9 @@
     "url": "https://painel.gdoor.com.br",
     "icon": "https://gdoor-sistemas.github.io/uptime-painel-revenda/gdoor-icon.svg",
     "slug": "painel-da-revenda",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.98%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
@@ -15,14 +15,16 @@
     "timeWeek": 766,
     "timeMonth": 761,
     "timeYear": 780,
-    "dailyMinutesDown": {}
+    "dailyMinutesDown": {
+      "2026-12-20": 0
+    }
   },
   {
     "name": "Login da Revenda",
     "url": "https://painel.gdoor.com.br/rev/login",
     "icon": "https://gdoor-sistemas.github.io/uptime-painel-revenda/gdoor-icon.svg",
     "slug": "login-da-revenda",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
